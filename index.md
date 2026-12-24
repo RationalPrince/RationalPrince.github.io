@@ -32,19 +32,19 @@ Energy, chokepoints and sovereign capital, analyzed the way a desk analyzes them
 
 ## Desk reference: Is the Strait of Hormuz open?
 
-Reference current to mid-August 2026. Sources are cited in full in the Playbook.
+Status and traffic figures current to December 23, 2026, from the linked sources. This is a reference, not a live tracker.
 
 ### Is the Strait of Hormuz open right now?
 
-No. The Strait of Hormuz has been closed in effect since late February 2026, when the United States and Israel began strikes on Iran. Iran has enforced the closure by attacking vessels attempting transit, and the United States has run a naval blockade alongside an escort operation.
+Not to normal commercial traffic. As of December 23, 2026, ships are getting through, but far fewer than before the war. The UK's maritime security agency, UKMTO, [verified 174 transits](https://www.iranintl.com/en/202612189170) in the week to December 16, about 80% below pre-war levels.
 
-Closed does not mean empty. Traffic has become conditional rather than absent — some vessels move by permit, some under escort, some dark with tracking disabled. Weekly transit counts have run at a fraction of pre-war levels, recovering and collapsing again with each round of attacks.
+The disruption began on February 28, 2026, when the United States and Israel began strikes on Iran. A June agreement to end the war [collapsed](https://thedefensepost.com/2026/12/23/strait-hormuz-guide/), and the United States resumed its blockade of Iranian ports on July 14. That blockade was [still being enforced](https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-december-23-2026) on December 22. Ships now cross by Iranian permit, under US protection, or with tracking switched off.
 
 This page is a reference, not a live tracker. For current status check maritime advisories; for the framework that tells you what a change in status is worth, see [the Playbook](https://rationalprince.gumroad.com/l/ejasp?wanted=true&utm_source=rationalprince.com&utm_medium=site&utm_campaign=faq_playbook).
 
 ### Is the Strait of Hormuz still closed today?
 
-Status has not reverted. What changes week to week is how much moves through, not whether the closure holds — permitted and escorted transits rise between strike rounds and collapse after them, which is why the same question gets a different-sounding answer depending on the week it is asked.
+Traffic is still severely restricted, and the risk is rising. The Washington Post reported [at least 23 attacks on ships](https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/) in December by the 19th, after 33 in November and 37 in October, with strikes reaching from the UAE coast to southern Iraq.
 
 Treat any single day's headline as a data point in that pattern rather than a turning point. The durable signal is in war-risk insurance quotes and escort availability, both of which move before the news does.
 
@@ -86,9 +86,9 @@ It is also the shortest lever in the region. Any actor able to make transit unce
 
 ### How many ships pass through the Strait of Hormuz today?
 
-Before the closure, roughly 100 to 120 vessel movements a day, including 30 to 40 laden tankers carrying about 20 million barrels of crude and products. Since late February 2026 the count has run at a fraction of that, rising between strike rounds and falling after them.
+About 25 a day on the UKMTO count: [174 verified transits](https://www.iranintl.com/en/202612189170) in the week to December 16, 2026. Before the war, trackers put the norm at roughly 85 to 120 vessel movements a day, depending on which ships they count.
 
-No public number is exact right now. Transit counts are built from AIS, and a meaningful share of vessels are moving with transponders off, so trackers undercount the dark fleet and overcount confidence. Use the trend, not the day.
+No public number is exact right now. UKMTO counts only what it can verify. Trackers built on AIS signals show far less, [about 8 crossings a day](https://hormuz.now/faq), because many ships sail with transponders off. Use the trend, not the day.
 
 ### What happens to oil when the Strait of Hormuz closes?
 
@@ -108,7 +108,7 @@ Nameplate is not throughput. Bypass routes have their own vulnerabilities, susta
 
 Reopening is a gradient, not a switch. Once transit is granted case by case — by permit, by escort convoy, by flag or by counterparty — the strait can be functionally open for some cargoes and closed for others on the same day.
 
-For pricing, that is the point. The market will not get a clean reopening headline to trade; it gets a slow change in who is allowed through and at what cost, which shows up in insurance quotes and transit counts well before it shows up in policy statements.
+There is no agreed date. As of mid-December 2026, talks to end the war [had stalled](https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/). For pricing, watch who is allowed through and at what cost. That shows up in insurance quotes and transit counts well before it shows up in policy statements.
 
 ## About
 
