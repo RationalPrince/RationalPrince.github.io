@@ -32,7 +32,7 @@ ul.bul{padding-left:1.1em;margin:14px 0 0;color:var(--ivory-2)}ul.bul li{margin:
 .foot-in a:hover{color:var(--ivory)}
 .foot-in span{margin-left:auto}
 .legal{font-size:12.5px;color:#5d646d;max-width:80ch;margin:18px 0 0}
-@media (max-width:700px){.menu{gap:18px}.menu li:nth-child(-n+2){display:none}.menu a{white-space:nowrap}}
+@media (max-width:700px){.menu{gap:18px}.menu li:nth-child(2){display:none}.menu a{white-space:nowrap}}
 /* research articles */
 .article{max-width:740px}
 .crumb{font-size:13px;color:var(--slate);margin:0 0 22px}.crumb a{color:var(--ivory-2)}.crumb a:hover{color:var(--gold)}
@@ -56,4 +56,4 @@ ul.bul{padding-left:1.1em;margin:14px 0 0;color:var(--ivory-2)}ul.bul li{margin:
 .btn-line{color:var(--gold)}.btn-line:hover{color:var(--ivory);border-color:var(--ivory)}
 .related{margin-top:16px}
 @media (max-width:700px){.head-in{gap:16px}.brand-name{font-size:20px}.menu{gap:14px}.menu a{font-size:13px}}
-@media (max-width:430px){.menu li:nth-child(4){display:none}}
+@media (max-width:480px){.menu li:nth-child(n+4){display:none}}

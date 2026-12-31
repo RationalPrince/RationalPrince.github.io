@@ -120,6 +120,7 @@ RationalPrince publishes research and educational material. Nothing here is inve
 
 ## Free research
 
+- [Strait of Hormuz: What Still Moves, What Bypasses It and What It Does to Oil](https://rationalprince.com/research/strait-of-hormuz/)
 - [Brent vs WTI: What Physical Flows and Geopolitics Reveal About the Spread](https://rationalprince.com/research/brent-vs-wti-spread/)
 - [Contango vs Backwardation: What the Oil Futures Curve Tells You](https://rationalprince.com/research/contango-vs-backwardation-oil/)
 - [Crack Spread Explained: How Refining Margins Signal Oil Demand](https://rationalprince.com/research/crack-spread-explained/)
