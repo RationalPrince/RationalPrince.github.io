@@ -32,11 +32,11 @@ Energy, chokepoints and sovereign capital, analyzed the way a desk analyzes them
 
 ## Desk reference: Is the Strait of Hormuz open?
 
-Status and traffic figures current to December 23, 2026, from the linked sources. This is a reference, not a live tracker.
+Status and traffic figures current to December 31, 2026, from the linked sources. This is a reference, not a live tracker.
 
 ### Is the Strait of Hormuz open right now?
 
-Not to normal commercial traffic. As of December 23, 2026, ships are getting through, but far fewer than before the war. The UK's maritime security agency, UKMTO, [verified 174 transits](https://www.iranintl.com/en/202612189170) in the week to December 16, about 80% below pre-war levels.
+Not to normal commercial traffic. As of December 31, 2026, ships are getting through, but far fewer than before the war. The UK's maritime security agency, UKMTO, [confirmed at least 176 transits](https://www.bairdmaritime.com/security/incidents/acts-of-war/strait-hormuz-vessels-projectile-strikes) in the week to December 23, about 80% below pre-war levels.
 
 The disruption began on February 28, 2026, when the United States and Israel began strikes on Iran. A June agreement to end the war [collapsed](https://thedefensepost.com/2026/12/23/strait-hormuz-guide/), and the United States resumed its blockade of Iranian ports on July 14. That blockade was [still being enforced](https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-december-23-2026) on December 22. Ships now cross by Iranian permit, under US protection, or with tracking switched off.
 
@@ -86,7 +86,7 @@ It is also the shortest lever in the region. Any actor able to make transit unce
 
 ### How many ships pass through the Strait of Hormuz today?
 
-About 25 a day on the UKMTO count: [174 verified transits](https://www.iranintl.com/en/202612189170) in the week to December 16, 2026. Before the war, trackers put the norm at roughly 85 to 120 vessel movements a day, depending on which ships they count.
+About 25 a day on the UKMTO count: [at least 176 confirmed transits](https://www.bairdmaritime.com/security/incidents/acts-of-war/strait-hormuz-vessels-projectile-strikes) in the week to December 23, 2026. Before the war, trackers put the norm at roughly 85 to 120 vessel movements a day, depending on which ships they count.
 
 No public number is exact right now. UKMTO counts only what it can verify. Trackers built on AIS signals show far less, [about 8 crossings a day](https://hormuz.now/faq), because many ships sail with transponders off. Use the trend, not the day.
 
